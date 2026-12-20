@@ -2,6 +2,11 @@
 
 This website is built using [Fumadocs](https://fumadocs.dev/) on [Astro](https://astro.build/).
 
+> [!WARNING]
+> **This repository has been forked/moved.** Active development and updates now live in the new repository at [UmmItOS/GPU-pass-through](https://github.com/UmmItOS/GPU-pass-through).
+
+This website is built using [Fumadocs](https://fumadocs.dev) on [Astro](https://astro.build).
+
 ## Installation
 
 To get started, install the necessary dependencies:
